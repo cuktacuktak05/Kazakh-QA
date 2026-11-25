@@ -1,0 +1,57 @@
+# ===============================
+#  Requirements for All Experiments
+#  (Exp 1: Retrieval Benchmark, Exp 2.1: KGD, Exp 2.2: ETI, Exp 2.3: RAG)
+# ===============================
+
+# ---------- Core scientific stack ----------
+numpy>=1.24
+pandas>=2.1
+matplotlib>=3.8
+scipy>=1.11
+tqdm>=4.66
+python-dotenv>=1.0
+
+# ---------- Machine Learning / Deep Learning ----------
+torch>=2.1
+torchvision>=0.16
+torchaudio>=2.1
+
+# ---------- Hugging Face / Transformers ecosystem ----------
+transformers>=4.43
+accelerate>=0.32
+sentencepiece>=0.2.0
+bitsandbytes>=0.43
+huggingface-hub>=0.23
+datasets>=3.0.0
+
+# ---------- Retrieval / Embeddings ----------
+faiss-cpu>=1.8.0
+rank-bm25>=0.2.2
+sentence-transformers>=2.7
+openai>=1.40.0
+chromadb>=0.5.0
+langchain>=0.2.0
+langchain-community>=0.2.0
+langchain-core>=0.2.0
+
+# ---------- Utility & Data Handling ----------
+requests>=2.31
+uuid>=1.30
+joblib>=1.4
+regex>=2023.12
+typing-extensions>=4.10
+jsonlines>=4.0
+
+# ---------- Optional Visualization / QA ----------
+seaborn>=0.13
+jupyterlab>=4.0
+notebook>=7.0
+
+# ---------- Google Colab Compatibility ----------
+# Only needed if running in Google Colab (safe to skip locally)
+google-colab>=1.0
+
+# ---------- Optional Development Tools ----------
+black>=24.0
+isort>=5.13
+flake8>=7.0

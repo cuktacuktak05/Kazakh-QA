@@ -1,0 +1,16 @@
+cfg_A_lang,cfg_A_style,cfg_B_lang,cfg_B_style,b_A_correct_B_wrong,c_A_wrong_B_correct,both_correct,both_wrong,n_discordant,p_exact_two_sided,AR_A,AR_B,HR_A,HR_B,direction_AR,significant_0.05
+EN,AbstainFirst,EN,Strict,7,5,141,47,12,0.774414,0.74,0.73,0.26,0.27,A>B (AR),False
+EN,Base,EN,AbstainFirst,9,5,143,43,14,0.42395,0.76,0.74,0.24,0.26,A>B (AR),False
+EN,Base,EN,Strict,11,5,141,43,16,0.210114,0.76,0.73,0.24,0.27,A>B (AR),False
+KK,AbstainFirst,EN,AbstainFirst,1,77,71,51,78,0.0,0.36,0.74,0.64,0.26,B>A (AR),True
+KK,AbstainFirst,EN,Base,0,80,72,48,80,0.0,0.36,0.76,0.64,0.24,B>A (AR),True
+KK,AbstainFirst,EN,Strict,1,75,71,53,76,0.0,0.36,0.73,0.64,0.27,B>A (AR),True
+KK,AbstainFirst,KK,Strict,20,67,52,61,87,0.0,0.36,0.595,0.64,0.405,B>A (AR),True
+KK,Base,EN,AbstainFirst,3,44,104,49,47,0.0,0.535,0.74,0.465,0.26,B>A (AR),True
+KK,Base,EN,Base,1,46,106,47,47,0.0,0.535,0.76,0.465,0.24,B>A (AR),True
+KK,Base,EN,Strict,3,42,104,51,45,0.0,0.535,0.73,0.465,0.27,B>A (AR),True
+KK,Base,KK,AbstainFirst,37,2,70,91,39,0.0,0.535,0.36,0.465,0.64,A>B (AR),True
+KK,Base,KK,Strict,28,40,79,53,68,0.18181,0.535,0.595,0.465,0.405,B>A (AR),False
+KK,Strict,EN,AbstainFirst,11,40,108,41,51,5.7e-05,0.595,0.74,0.405,0.26,B>A (AR),True
+KK,Strict,EN,Base,11,44,108,37,55,9e-06,0.595,0.76,0.405,0.24,B>A (AR),True
+KK,Strict,EN,Strict,11,38,108,43,49,0.000142,0.595,0.73,0.405,0.27,B>A (AR),True

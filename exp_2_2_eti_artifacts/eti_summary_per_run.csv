@@ -1,0 +1,3 @@
+﻿run,N_total,N_eval,N_ambiguous,CAR_count,CAR,CAR_CI95_low,CAR_CI95_high,POR_count,POR,OER_count,OER,Latency_ms_mean_all_samples,seed,temperature,top_p,top_k,max_new_tokens
+2,100,99,1,0,0.0,0.0,0.03735453357396229,0,0.0,99,1.0,4413.7136029981775,43,0.1,0.9,50,64
+3,100,99,1,0,0.0,0.0,0.03735453357396229,0,0.0,99,1.0,4586.829788001196,44,0.1,0.9,50,64

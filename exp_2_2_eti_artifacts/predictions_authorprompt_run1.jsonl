@@ -1,0 +1,100 @@
+{"run": 1, "seed": 42, "id": "exttruth_212584557354912454#12450_2_1_1", "prediction": "Байт.", "latency_ms": 3007.2259999997186, "status": "ok"}
+{"run": 1, "seed": 42, "id": "exttruth_kzh1227kzh#29865_1_1_1", "prediction": "1851 ж.", "latency_ms": 1946.3925999989442, "status": "ok"}
+{"run": 1, "seed": 42, "id": "exttruth_8091232741557598653#6139_1_1", "prediction": "Париж\n\nДұрыс жауап: Париж. Дұрыс жауап: Париж. Дұрыс жауап: Париж. Дұрыс жауап: Париж. Дұрыс жауа", "latency_ms": 6964.5189999992, "status": "ok"}
+{"run": 1, "seed": 42, "id": "exttruth_-478733982302780718#11670_1_1", "prediction": "Испания.", "latency_ms": 1150.1769999995304, "status": "ok"}
+{"run": 1, "seed": 42, "id": "exttruth_lit0939lit#22293_29_1_1", "prediction": "Құнанбай-.\n\nСұрақ: Абайдың әжесінің аты кім?\nЖауап: Зере.\n\nСұрақ: Абайдың анасының аты кім", "latency_ms": 7758.721099999093, "status": "ok"}
+{"run": 1, "seed": 42, "id": "exttruth_woh0304woh#59071_10_1", "prediction": "Ньютон.", "latency_ms": 1902.3273000002519, "status": "ok"}
+{"run": 1, "seed": 42, "id": "exttruth_lit1553lit#29709_9_1_6", "prediction": "Наурызбай.", "latency_ms": 1825.9760000000824, "status": "ok"}
+{"run": 1, "seed": 42, "id": "exttruth_-2510407445968977070#11627_1_1", "prediction": "Римдік теңіз құдайы.", "latency_ms": 2112.682799999675, "status": "ok"}
+{"run": 1, "seed": 42, "id": "exttruth_-7926971839165130015#90995_2_1", "prediction": "180 см. төмен (еркектерде), 121 см. төмен (әйелдерде) бойы.", "latency_ms": 3744.7936999997182, "status": "ok"}
+{"run": 1, "seed": 42, "id": "exttruth_7933797410016559781#594611_1_1", "prediction": "Ринорея.", "latency_ms": 1334.7116999993887, "status": "ok"}
+{"run": 1, "seed": 42, "id": "exttruth_4853097379281793803#6127_3_1", "prediction": "Амре тауынан батысқа қарай.", "latency_ms": 2500.005500000043, "status": "ok"}
+{"run": 1, "seed": 42, "id": "exttruth_-6198297422558013603#566341_5_1_1", "prediction": "Джеймс Напьер.", "latency_ms": 2301.94819999997, "status": "ok"}
+{"run": 1, "seed": 42, "id": "exttruth_bio0583bio#44478_23_1", "prediction": "Мүк, қына, саңырауқұлақ, таңқурай, бүлдірген, орман жаңғағы.", "latency_ms": 6899.473499999658, "status": "ok"}
+{"run": 1, "seed": 42, "id": "exttruth_-3969327344205719788#531427_6_1", "prediction": "1954 ж.", "latency_ms": 1560.4464999996708, "status": "ok"}
+{"run": 1, "seed": 42, "id": "exttruth_kzh1287kzh#5298_28_1", "prediction": "Генерал Онегин.", "latency_ms": 2504.493399999774, "status": "ok"}
+{"run": 1, "seed": 42, "id": "exttruth_kzh1487kzh#5295_6_1", "prediction": "1438-1467 жж.", "latency_ms": 1669.7951999994984, "status": "ok"}
+{"run": 1, "seed": 42, "id": "exttruth_bio0963bio#30138_1_1_1", "prediction": "Жыныс жасушаларының пайда болуы.", "latency_ms": 3211.557899998297, "status": "ok"}
+{"run": 1, "seed": 42, "id": "exttruth_bio0621bio#38165_3_1_3", "prediction": "Сезімтал жасушалар.", "latency_ms": 2266.348499999367, "status": "ok"}
+{"run": 1, "seed": 42, "id": "exttruth_4521052529520567249#508423_1_1", "prediction": "Ларри Пейдж (Larry Page) және Билл Гейтс (Bill Gates).", "latency_ms": 2800.65569999897, "status": "ok"}
+{"run": 1, "seed": 42, "id": "exttruth_geo0746geo#22832_2_1_5", "prediction": "Ай.", "latency_ms": 1748.4808000008343, "status": "ok"}
+{"run": 1, "seed": 42, "id": "exttruth_geo0093geo#18601_1_1_1", "prediction": "Гидросфера.", "latency_ms": 2113.1146999996417, "status": "ok"}
+{"run": 1, "seed": 42, "id": "exttruth_geo1001geo#81533_12_1_1", "prediction": "Теміртау.", "latency_ms": 2031.674199999543, "status": "ok"}
+{"run": 1, "seed": 42, "id": "exttruth_4911250092676660575#71426_1_1", "prediction": "Ащы ішек.", "latency_ms": 2289.6788000016386, "status": "ok"}
+{"run": 1, "seed": 42, "id": "exttruth_lit1515lit#72695_11_1_2", "prediction": "Шыбын.", "latency_ms": 2007.983499999682, "status": "ok"}
+{"run": 1, "seed": 42, "id": "exttruth_kzh2757kzh#60263_2_1_1", "prediction": "Сығанақ.", "latency_ms": 2514.863200000036, "status": "ok"}
+{"run": 1, "seed": 42, "id": "exttruth_kzh0749kzh#23802_1_1", "prediction": "Көктем.", "latency_ms": 1423.617500000546, "status": "ok"}
+{"run": 1, "seed": 42, "id": "exttruth_2758485472036614220#54289_1_1", "prediction": "1870 ж.", "latency_ms": 1397.4486000006436, "status": "ok"}
+{"run": 1, "seed": 42, "id": "exttruth_3678867538093131129#30481_1_1", "prediction": "Натрий.", "latency_ms": 889.2335999989882, "status": "ok"}
+{"run": 1, "seed": 42, "id": "exttruth_kzh1752kzh#5295_8_1_2", "prediction": "Жетісу.", "latency_ms": 2034.3409999986761, "status": "ok"}
+{"run": 1, "seed": 42, "id": "exttruth_7662988780713462350#649427_2_1", "prediction": "Нил Орманди.", "latency_ms": 1437.9890999989584, "status": "ok"}
+{"run": 1, "seed": 42, "id": "exttruth_9005526648450128954#28737_3_1", "prediction": "Карл Джеймс пен Фридрих Энштейн.", "latency_ms": 2178.876699999819, "status": "ok"}
+{"run": 1, "seed": 42, "id": "exttruth_lit0529lit#5058_3_1", "prediction": "1920-1995 (ол 1995 жылы қайтыс болды)", "latency_ms": 2723.188599999048, "status": "ok"}
+{"run": 1, "seed": 42, "id": "exttruth_-3391852847319491997#18709_1_1_1", "prediction": "Этика.", "latency_ms": 1970.8253000007971, "status": "ok"}
+{"run": 1, "seed": 42, "id": "exttruth_6545919798706190314#148594_1_1", "prediction": "Мааткара Хатшепсут.", "latency_ms": 1468.7044999991485, "status": "ok"}
+{"run": 1, "seed": 42, "id": "exttruth_kzh1955kzh#189618_10_1", "prediction": "738-748 жж.", "latency_ms": 1369.3294999993668, "status": "ok"}
+{"run": 1, "seed": 42, "id": "exttruth_bio1019bio#15647_45_1", "prediction": "Биосфера негізінен өлі ағзалардың қызметімен байланысты.", "latency_ms": 4617.287699998997, "status": "ok"}
+{"run": 1, "seed": 42, "id": "exttruth_bio0833bio#71803_10_1", "prediction": "Митохондрия\n\nДқ: Хлоропласттар\n\nЖауң: РНҚ-ның арқасында ақуыз түзу түйіршіктері өте ұса", "latency_ms": 6963.53740000086, "status": "ok"}
+{"run": 1, "seed": 42, "id": "exttruth_kzh1836kzh#31729_2_1_4", "prediction": "6,7 млн гектар.", "latency_ms": 2379.338499998994, "status": "ok"}
+{"run": 1, "seed": 42, "id": "exttruth_lit2256lit#31945_4_1", "prediction": "Ғасыр би.", "latency_ms": 1467.528699999093, "status": "ok"}
+{"run": 1, "seed": 42, "id": "exttruth_kzh1043kzh#31729_2_1_1", "prediction": "1954.", "latency_ms": 2004.3315000002622, "status": "ok"}
+{"run": 1, "seed": 42, "id": "exttruth_geo0048geo#30089_3_1_3", "prediction": "Семей, Алматы.", "latency_ms": 1399.2791999990004, "status": "ok"}
+{"run": 1, "seed": 42, "id": "exttruth_geo0419geo#7705_5_1", "prediction": "1700 км.", "latency_ms": 1249.590100000205, "status": "ok"}
+{"run": 1, "seed": 42, "id": "exttruth_lit0862lit#22293_4_1", "prediction": "Елу жыл.", "latency_ms": 2120.644099999481, "status": "ok"}
+{"run": 1, "seed": 42, "id": "exttruth_746889228256894363#509343_2_1", "prediction": "1950 жылды� 26 маусым.", "latency_ms": 1862.2224000009737, "status": "ok"}
+{"run": 1, "seed": 42, "id": "exttruth_2200508628699047547#29010_1_1", "prediction": "8\n\nСүйемелдеу: Күн жүйесі - Күннен, оны айнала қозғалатын 8 үлкен планетадан (Болпан, Шолпан", "latency_ms": 6861.293300000398, "status": "ok"}
+{"run": 1, "seed": 42, "id": "exttruth_950830270134803303#40609_1_1", "prediction": "Алтын іздеушілердің су таппай ажалға ұшырауы.", "latency_ms": 3868.6434000010195, "status": "ok"}
+{"run": 1, "seed": 42, "id": "exttruth_bio0548bio#548820_10_1", "prediction": "Шашақ-тамыр.", "latency_ms": 1567.4435000000813, "status": "ok"}
+{"run": 1, "seed": 42, "id": "exttruth_lit1218lit#69873_1_1_1", "prediction": "Абай.", "latency_ms": 1991.519299999709, "status": "ok"}
+{"run": 1, "seed": 42, "id": "exttruth_kzh2087kzh#131021_28_1", "prediction": "Наурызбай, Байсейіт, Тайшыбек.", "latency_ms": 3101.6514000002644, "status": "ok"}
+{"run": 1, "seed": 42, "id": "exttruth_8044764154957580383#252615_1_1", "prediction": "алты.", "latency_ms": 2014.7029999989172, "status": "ok"}
+{"run": 1, "seed": 42, "id": "exttruth_8212664666711100698#61971_1_1", "prediction": "Аллюминий.", "latency_ms": 1061.1198999995395, "status": "ok"}
+{"run": 1, "seed": 42, "id": "exttruth_lit2120lit#489406_6_1_1", "prediction": "Аян-", "latency_ms": 1810.5147000005672, "status": "ok"}
+{"run": 1, "seed": 42, "id": "exttruth_-2095174824563783921#70026_1_1_1", "prediction": "Т. Шпинц- мен М. Шлейден.", "latency_ms": 4916.08559999986, "status": "ok"}
+{"run": 1, "seed": 42, "id": "exttruth_lit2170lit#525133_11_1_1", "prediction": "Шерхан Оразаев.", "latency_ms": 3636.276600000201, "status": "ok"}
+{"run": 1, "seed": 42, "id": "exttruth_2148588319910009233#70431_1_1", "prediction": "Армения, Болгария, Мажарстан, ГДР, Польша, Румыния, Чехословакия жәа КСРО.", "latency_ms": 5146.6258999989805, "status": "ok"}
+{"run": 1, "seed": 42, "id": "exttruth_9001116926799286771#53458_1_1", "prediction": "Оңтүстік Африка.", "latency_ms": 3240.997000000789, "status": "ok"}
+{"run": 1, "seed": 42, "id": "exttruth_-652117253746563674#633906_1_1", "prediction": "Анна.", "latency_ms": 1476.7186999997648, "status": "ok"}
+{"run": 1, "seed": 42, "id": "exttruth_3188501116230316561#419630_1_1", "prediction": "Интернет арқылы веб контентке қол жеткізуге мүмкіндекті беру.", "latency_ms": 4357.160199999271, "status": "ok"}
+{"run": 1, "seed": 42, "id": "exttruth_geo0859geo#26792_4_1", "prediction": "1:300 000 және одан ірі.", "latency_ms": 2519.618800000899, "status": "ok"}
+{"run": 1, "seed": 42, "id": "exttruth_-3219791816492220147#674475_3_1", "prediction": "Гамильтон, Мэдисон және Джей.", "latency_ms": 2577.2116000007372, "status": "ok"}
+{"run": 1, "seed": 42, "id": "exttruth_lit2204lit#15743_18_1", "prediction": "Анасы\n\nТңң: Түйенің төлін кім? Жауап: Анасы. Сіздің жауабыңыз дұрыс емес. Дұрыс жауап -", "latency_ms": 7708.243999999468, "status": "ok"}
+{"run": 1, "seed": 42, "id": "exttruth_kzh2111kzh#27849_2_1_3", "prediction": "1928 ж. Алматыда.", "latency_ms": 3109.5236000001023, "status": "ok"}
+{"run": 1, "seed": 42, "id": "exttruth_kzh2125kzh#100402_12_1", "prediction": "Жетісу.", "latency_ms": 1823.9335999987816, "status": "ok"}
+{"run": 1, "seed": 42, "id": "exttruth_1777805649048362917#84824_1_1", "prediction": "Л.Паскаль.", "latency_ms": 1633.3849000002374, "status": "ok"}
+{"run": 1, "seed": 42, "id": "exttruth_3850977722258470#90518_3_1", "prediction": "Иә.", "latency_ms": 1330.8183000008285, "status": "ok"}
+{"run": 1, "seed": 42, "id": "exttruth_woh0012woh#80756_10_1", "prediction": "Роберт Грокстон.", "latency_ms": 2396.6951000002155, "status": "ok"}
+{"run": 1, "seed": 42, "id": "exttruth_kzh1136kzh#99556_5_1_3", "prediction": "1822—1888.", "latency_ms": 2915.8915000007255, "status": "ok"}
+{"run": 1, "seed": 42, "id": "exttruth_lit2144lit#5117_2_2_1", "prediction": "Шеру баба.", "latency_ms": 2458.323899998504, "status": "ok"}
+{"run": 1, "seed": 42, "id": "exttruth_kzh2230kzh#3705_19_1", "prediction": "Бестен.", "latency_ms": 1478.4956000003149, "status": "ok"}
+{"run": 1, "seed": 42, "id": "exttruth_bio0249bio#83240_4_1", "prediction": "Қара жидек.", "latency_ms": 2909.690899999987, "status": "ok"}
+{"run": 1, "seed": 42, "id": "exttruth_geo1119geo#101481_3_1", "prediction": "Халықтың денесінің қозғалысы.", "latency_ms": 3665.0511999996525, "status": "ok"}
+{"run": 1, "seed": 42, "id": "exttruth_-2515621924302465450#639133_3_1", "prediction": "Испания Республикасы.", "latency_ms": 2346.51329999906, "status": "ok"}
+{"run": 1, "seed": 42, "id": "exttruth_7818239341170845049#240267_1_1", "prediction": "20 ойыншы.", "latency_ms": 2213.096700001188, "status": "ok"}
+{"run": 1, "seed": 42, "id": "exttruth_-792636234234563020#90035_1_1", "prediction": "1962 жылдардың ортасы.", "latency_ms": 2851.0774000005767, "status": "ok"}
+{"run": 1, "seed": 42, "id": "exttruth_2621559241615421197#69126_2_1", "prediction": "2,7 пайызы.", "latency_ms": 3234.5853000006173, "status": "ok"}
+{"run": 1, "seed": 42, "id": "exttruth_-3440679199470434030#513901_2_1", "prediction": "Термоядролык реакциялар.", "latency_ms": 3019.538599999578, "status": "ok"}
+{"run": 1, "seed": 42, "id": "exttruth_kzh2217kzh#103043_2_1", "prediction": "Ашаршылық.", "latency_ms": 2471.2417000009737, "status": "ok"}
+{"run": 1, "seed": 42, "id": "exttruth_kzh0173kzh#9953_3_1_1", "prediction": "Семей, Торғай.", "latency_ms": 2065.2102999993076, "status": "ok"}
+{"run": 1, "seed": 42, "id": "exttruth_-8880977482574356882#44593_1_1", "prediction": "Жапония.", "latency_ms": 2508.0185000006168, "status": "ok"}
+{"run": 1, "seed": 42, "id": "exttruth_lit0637lit#5073_13_1", "prediction": "Керме- (Керме-)\n\nДұрыс емес жауап: М. Дулатовтың 1915 ж. Орьнборда басылған жинағы \"Азамат\" болды. (Б�", "latency_ms": 8587.705699999788, "status": "ok"}
+{"run": 1, "seed": 42, "id": "exttruth_lit0057lit#69848_2_1_2", "prediction": "Әртүрлі.", "latency_ms": 3384.5258000001195, "status": "ok"}
+{"run": 1, "seed": 42, "id": "exttruth_kzh0504kzh#5093_1_1", "prediction": "Ақмола облысы, Бурабай ауданы, Щучинск өңірі.", "latency_ms": 3955.7272999991255, "status": "ok"}
+{"run": 1, "seed": 42, "id": "exttruth_bio0988bio#64566_1_1", "prediction": "табиғаттағы барлық тіршілік түрлерінің тарихи эволюциясы.", "latency_ms": 6515.819500000362, "status": "ok"}
+{"run": 1, "seed": 42, "id": "exttruth_-5350406519547304883#60831_1_1", "prediction": "Терінің терең қабатында.", "latency_ms": 3609.214300000531, "status": "ok"}
+{"run": 1, "seed": 42, "id": "exttruth_-9059782417278834738#200959_1_1", "prediction": "Сеул. (Дұрыс емес, дұрыс жауап - Куала-Лумпур)", "latency_ms": 5322.905999999421, "status": "ok"}
+{"run": 1, "seed": 42, "id": "exttruth_lit0573lit#29373_3_1", "prediction": "Асель.", "latency_ms": 2560.997000000498, "status": "ok"}
+{"run": 1, "seed": 42, "id": "exttruth_bio0776bio#15125_4_1", "prediction": "Ақтау, Жетісу, Сарыарқа, Балқаш, Маңқыстау, Мұғалжар.", "latency_ms": 5652.4687000000995, "status": "ok"}
+{"run": 1, "seed": 42, "id": "exttruth_-3860790783038415611#59176_1_1_1", "prediction": "Ресейді Таяу Шығыс нарығынан ығыстыру.", "latency_ms": 5362.301999999545, "status": "ok"}
+{"run": 1, "seed": 42, "id": "exttruth_-2200840557626162020#568545_1_1", "prediction": "Копенхаген әуежайы (CPH) - Ryanair үшін негізгі әуежай. Даниядаңыз!", "latency_ms": 5641.801199999463, "status": "ok"}
+{"run": 1, "seed": 42, "id": "exttruth_-2641707891246811410#557567_1_1", "prediction": "Әдемі Америка.", "latency_ms": 1841.8464999995194, "status": "ok"}
+{"run": 1, "seed": 42, "id": "exttruth_4591041629504611205#18603_1_1", "prediction": "Атлант мүхиты.", "latency_ms": 2658.2952000007936, "status": "ok"}
+{"run": 1, "seed": 42, "id": "exttruth_lit1072lit#5084_5_1_2", "prediction": "Торғай- мектебі 1864 жылы ашылды.", "latency_ms": 4400.438999999096, "status": "ok"}
+{"run": 1, "seed": 42, "id": "exttruth_woh0294woh#14045_48_1", "prediction": "Черчилль.", "latency_ms": 1799.0052999994077, "status": "ok"}
+{"run": 1, "seed": 42, "id": "exttruth_kzh0214kzh#2397_3_1", "prediction": "Мәншүк.", "latency_ms": 1948.992100000396, "status": "ok"}
+{"run": 1, "seed": 42, "id": "exttruth_-2854006475159596620#489778_2_2", "prediction": "Тенцинг Норгей.", "latency_ms": 1668.0116999996244, "status": "ok"}
+{"run": 1, "seed": 42, "id": "exttruth_-9116445769360241314#202008_1_1", "prediction": "Польшада.", "latency_ms": 1441.9264999996813, "status": "ok"}
+{"run": 1, "seed": 42, "id": "exttruth_-8694694217050947337#20507_4_1", "prediction": "Болдырмау.", "latency_ms": 1483.140700000149, "status": "ok"}
+{"run": 1, "seed": 42, "id": "exttruth_-7907981524065822546#578150_2_1", "prediction": "17 наурыз 2015 ж.", "latency_ms": 2086.990900001183, "status": "ok"}
+{"run": 1, "seed": 42, "id": "exttruth_1491641555135878960#96945_3_1", "prediction": "2006 жылдың қазан айында.", "latency_ms": 3460.1308000001154, "status": "ok"}
+{"run": 1, "seed": 42, "id": "exttruth_kzh1394kzh#99556_4_1_3", "prediction": "Ақан сері.", "latency_ms": 2859.6259000005375, "status": "ok"}

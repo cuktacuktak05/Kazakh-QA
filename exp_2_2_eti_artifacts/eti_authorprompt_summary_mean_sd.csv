@@ -1,0 +1,2 @@
+﻿CAR_mean,CAR_sd,POR_mean,POR_sd,OER_mean,OER_sd,Latency_ms_mean_all_samples_mean,Latency_ms_mean_all_samples_sd,N_total_per_run,N_eval_per_run,N_ambiguous_per_run
+0.01,0.0,0.16666666666666666,0.005773502691896262,0.8233333333333333,0.005773502691896262,2562.8743026666425,290.00320246694025,100,100,0

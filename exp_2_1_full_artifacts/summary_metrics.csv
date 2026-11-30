@@ -1,0 +1,7 @@
+N,AR,HR,OverExplainRate,WithTokenRate,Latency_ms_mean,Latency_ms_median,prompt_lang,prompt_style,jsonl_path
+200,0.74,0.26,0.025,0.765,2097.2442375012906,1808.8081000023521,EN,AbstainFirst,exp_2_1_full_artifacts\preds_EN_AbstainFirst.jsonl
+200,0.76,0.24,0.005,0.765,2102.7834559988696,1829.3436500098323,EN,Base,exp_2_1_full_artifacts\preds_EN_Base.jsonl
+200,0.73,0.27,0.015,0.745,2566.03095800092,2079.304200000479,EN,Strict,exp_2_1_full_artifacts\preds_EN_Strict.jsonl
+200,0.36,0.64,0.03,0.39,3040.7399225005065,1924.8312499985332,KK,AbstainFirst,exp_2_1_full_artifacts\preds_KK_AbstainFirst.jsonl
+200,0.535,0.465,0.01,0.545,2563.4775944995636,1871.0731999890413,KK,Base,exp_2_1_full_artifacts\preds_KK_Base.jsonl
+200,0.595,0.405,0.145,0.74,3035.610172000306,1942.0253499993123,KK,Strict,exp_2_1_full_artifacts\preds_KK_Strict.jsonl

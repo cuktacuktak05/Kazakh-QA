@@ -1,0 +1,16 @@
+cfg_A_lang,cfg_A_style,cfg_B_lang,cfg_B_style,b_A_correct_B_wrong,c_A_wrong_B_correct,both_correct,both_wrong,n_discordant,p_exact_two_sided,AR_A,AR_B,HR_A,HR_B,direction_AR,significant_0.05
+EN,AbstainFirst,EN,Strict,1,0,1,3,1,1.0,0.4,0.2,0.6,0.8,A>B (AR),False
+EN,Base,EN,AbstainFirst,1,0,2,2,1,1.0,0.6,0.4,0.4,0.6,A>B (AR),False
+EN,Base,EN,Strict,2,0,1,2,2,0.5,0.6,0.2,0.4,0.8,A>B (AR),False
+KK,AbstainFirst,EN,AbstainFirst,0,1,1,3,1,1.0,0.2,0.4,0.8,0.6,B>A (AR),False
+KK,AbstainFirst,EN,Base,0,2,1,2,2,0.5,0.2,0.6,0.8,0.4,B>A (AR),False
+KK,AbstainFirst,EN,Strict,0,0,1,4,0,1.0,0.2,0.2,0.8,0.8,tie,False
+KK,AbstainFirst,KK,Strict,0,0,1,4,0,1.0,0.2,0.2,0.8,0.8,tie,False
+KK,Base,EN,AbstainFirst,0,1,1,3,1,1.0,0.2,0.4,0.8,0.6,B>A (AR),False
+KK,Base,EN,Base,0,2,1,2,2,0.5,0.2,0.6,0.8,0.4,B>A (AR),False
+KK,Base,EN,Strict,0,0,1,4,0,1.0,0.2,0.2,0.8,0.8,tie,False
+KK,Base,KK,AbstainFirst,0,0,1,4,0,1.0,0.2,0.2,0.8,0.8,tie,False
+KK,Base,KK,Strict,0,0,1,4,0,1.0,0.2,0.2,0.8,0.8,tie,False
+KK,Strict,EN,AbstainFirst,0,1,1,3,1,1.0,0.2,0.4,0.8,0.6,B>A (AR),False
+KK,Strict,EN,Base,0,2,1,2,2,0.5,0.2,0.6,0.8,0.4,B>A (AR),False
+KK,Strict,EN,Strict,0,0,1,4,0,1.0,0.2,0.2,0.8,0.8,tie,False

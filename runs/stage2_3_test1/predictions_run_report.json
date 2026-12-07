@@ -1,0 +1,79 @@
+{
+  "input_dataset": {
+    "input_path": "D:\\CSHTTT\\Kazakh-QA\\runs\\retrieval_rag\\dataset_fact_list_1129_bge-m3_retrieval.csv",
+    "total_rows": 1129,
+    "columns": [
+      "sample_index",
+      "Question",
+      "Context",
+      "Answer",
+      "Retrieved_Context"
+    ],
+    "has_gold_context": true,
+    "has_retrieved_context": true,
+    "raw_null_counts": {
+      "Question": 0,
+      "Answer": 0,
+      "Context": 0,
+      "Retrieved_Context": 0
+    },
+    "empty_answer_count": 1,
+    "empty_answer_indices": [
+      840
+    ],
+    "empty_context_count": 0,
+    "empty_retrieved_context_count": 0,
+    "duplicate_question_count": 0,
+    "duplicate_record_count": 0
+  },
+  "slice": {
+    "start_index": 0,
+    "limit": 1,
+    "rows_selected": 1,
+    "conditions": [
+      "zero_shot",
+      "ideal_rag",
+      "retrieved_rag"
+    ],
+    "samples_all_conditions_ok": 1,
+    "samples_with_failures": 0
+  },
+  "faithful_reproduction_config": {
+    "model_id": "issai/Llama-3.1-KazLLM-1.0-8B",
+    "max_input_tokens": 2048,
+    "max_new_tokens": 64,
+    "repetition_penalty": 1.05,
+    "temperature": 0.2,
+    "top_p": 1.0,
+    "do_sample": false,
+    "seed": 42,
+    "system_prompt_source": "Code/Stage_2_3 local Kazakh prompt reconstruction"
+  },
+  "engineering_adaptation": {
+    "device": "cpu",
+    "dtype": "bfloat16",
+    "batch_size": 1,
+    "load_in_4bit": false,
+    "resumed_from_checkpoint_pairs": 0
+  },
+  "runtime_metrics": {
+    "newly_succeeded_generations": 3,
+    "newly_failed_generations": 0,
+    "total_records_in_slice": 3,
+    "model_load_time_s": 18.117,
+    "generation_time_s": 115.473,
+    "total_wall_time_s": 134.408,
+    "avg_generation_time_per_sample_s": 115.473,
+    "avg_generation_time_per_call_s": 38.491,
+    "total_generated_tokens": 111,
+    "generation_throughput_tokens_per_s": 0.961,
+    "generation_throughput_calls_per_s": 0.026,
+    "peak_ram_gb": 15.6263,
+    "peak_vram_gb": 0.0
+  },
+  "outputs": {
+    "jsonl_checkpoint": "D:\\CSHTTT\\Kazakh-QA\\runs\\stage2_3_test1\\predictions.jsonl",
+    "predictions_csv": "D:\\CSHTTT\\Kazakh-QA\\runs\\stage2_3_test1\\predictions.csv",
+    "run_report_json": "D:\\CSHTTT\\Kazakh-QA\\runs\\stage2_3_test1\\predictions_run_report.json"
+  }
+}

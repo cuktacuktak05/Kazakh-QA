@@ -1,0 +1,21 @@
+# Stage 3 only; avoids optional Colab and GPU packages in the root requirements.
+numpy>=1.24
+pandas>=2.1
+psutil>=5.9
+python-dotenv>=1.0
+torch>=2.1
+transformers>=4.43
+accelerate>=0.32
+sentencepiece>=0.2
+huggingface-hub>=0.23
+FlagEmbedding>=1.4
+sentence-transformers>=2.7
+faiss-cpu>=1.8
+langchain-community>=0.2
+langchain-core>=0.2
+datasets>=3.0
+openai>=1.40
+ragas>=0.4.4,<0.5
+requests>=2.31
+reportlab>=4.0
+pdfplumber>=0.11

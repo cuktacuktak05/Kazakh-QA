@@ -1,1 +1,10 @@
 ﻿.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.py[cod]
+emb_cache/
+runs/stage3_*/
+output/
+tmp/

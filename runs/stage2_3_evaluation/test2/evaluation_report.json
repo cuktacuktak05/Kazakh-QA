@@ -1,0 +1,70 @@
+{
+  "predictions_path": "D:\\CSHTTT\\Kazakh-QA\\runs\\stage2_3_test2\\predictions.csv",
+  "reference_verification": {
+    "reference_path": "D:\\CSHTTT\\Kazakh-QA\\runs\\retrieval_rag\\dataset_fact_list_1129_bge-m3_retrieval.csv",
+    "verified_rows": 5,
+    "question_mismatches": 0,
+    "answer_mismatches": 0
+  },
+  "evaluator_config": {
+    "primary_metric": "ragas.metrics.answer_correctness",
+    "judge_model": "openai/gpt-4o-mini",
+    "embedding_model": "openai/text-embedding-3-small",
+    "openai_base_url": "https://openrouter.ai/api/v1",
+    "supplementary_metrics": [
+      "Normalized_EM",
+      "Token_F1"
+    ]
+  },
+  "summary_by_condition": [
+    {
+      "Condition": "Zero-Shot",
+      "N_Total": 5,
+      "N_Generation_OK": 5,
+      "N_Generation_Failed": 0,
+      "N_Empty_Ground_Truth": 0,
+      "N_Scored_RAGAS": 5,
+      "Mean_Answer_Correctness": 0.131707,
+      "Std_Answer_Correctness": 0.145765,
+      "Supplementary_Mean_Exact_Match_Norm": 0.0,
+      "Supplementary_Mean_Token_F1": 0.171429,
+      "Non_Empty_Answer_Rate": 1.0
+    },
+    {
+      "Condition": "Ideal-RAG",
+      "N_Total": 5,
+      "N_Generation_OK": 5,
+      "N_Generation_Failed": 0,
+      "N_Empty_Ground_Truth": 0,
+      "N_Scored_RAGAS": 5,
+      "Mean_Answer_Correctness": 0.81111,
+      "Std_Answer_Correctness": 0.114333,
+      "Supplementary_Mean_Exact_Match_Norm": 0.0,
+      "Supplementary_Mean_Token_F1": 0.428571,
+      "Non_Empty_Answer_Rate": 1.0
+    },
+    {
+      "Condition": "Retrieved-RAG",
+      "N_Total": 5,
+      "N_Generation_OK": 5,
+      "N_Generation_Failed": 0,
+      "N_Empty_Ground_Truth": 0,
+      "N_Scored_RAGAS": 5,
+      "Mean_Answer_Correctness": 0.740767,
+      "Std_Answer_Correctness": 0.158621,
+      "Supplementary_Mean_Exact_Match_Norm": 0.0,
+      "Supplementary_Mean_Token_F1": 0.495238,
+      "Non_Empty_Answer_Rate": 1.0
+    }
+  ],
+  "paired_answer_correctness_deltas": {
+    "Ideal_RAG_minus_Zero_Shot": 0.679403,
+    "Retrieved_RAG_minus_Zero_Shot": 0.609059,
+    "Retrieved_RAG_minus_Ideal_RAG": -0.070343
+  },
+  "outputs": {
+    "per_sample_csv": "D:\\CSHTTT\\Kazakh-QA\\runs\\stage2_3_evaluation\\test2\\answer_correctness_by_sample.csv",
+    "summary_csv": "D:\\CSHTTT\\Kazakh-QA\\runs\\stage2_3_evaluation\\test2\\summary_answer_correctness.csv",
+    "report_json": "D:\\CSHTTT\\Kazakh-QA\\runs\\stage2_3_evaluation\\test2\\evaluation_report.json"
+  }
+}

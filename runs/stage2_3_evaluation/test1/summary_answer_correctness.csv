@@ -1,0 +1,4 @@
+﻿Condition,N_Total,N_Generation_OK,N_Generation_Failed,N_Empty_Ground_Truth,N_Scored_RAGAS,Mean_Answer_Correctness,Std_Answer_Correctness,Supplementary_Mean_Exact_Match_Norm,Supplementary_Mean_Token_F1,Non_Empty_Answer_Rate
+Zero-Shot,1,1,0,0,1,0.342249,0.0,0.0,0.0,1.0
+Ideal-RAG,1,1,0,0,1,0.863805,0.0,0.0,0.166667,1.0
+Retrieved-RAG,1,1,0,0,1,0.639093,0.0,0.0,0.5,1.0

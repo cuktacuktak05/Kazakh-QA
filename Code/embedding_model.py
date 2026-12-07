@@ -7,6 +7,13 @@ Original file is located at
     https://colab.research.google.com/drive/1L2pHwltue0pPlkYHY90488MXojfeJhAL
 """
 
+import faiss
+import torch
+from FlagEmbedding import BGEM3FlagModel
+from langchain_core.embeddings import Embeddings
+from sentence_transformers import SentenceTransformer
+
+
 class STEmbeddingsE5(Embeddings):
     """E5-style embeddings (uses instruction prefixes)."""
     def __init__(
@@ -107,20 +114,44 @@ class STEmbeddingsLaBSE(Embeddings):
 
 class BGEM3EmbeddingsLC(Embeddings):
     """BGE-M3 dense-only embeddings."""
-    def __init__(self, model_name="BAAI/bge-m3", use_fp16=True, device=None):
+    def __init__(self, model_name="BAAI/bge-m3", use_fp16=None, device=None, batch_size=12, max_length=2048):
         device = device or ("cuda" if torch.cuda.is_available() else "cpu")
+        if use_fp16 is None:
+            use_fp16 = (device == "cuda")
+        elif device == "cpu":
+            use_fp16 = False
+        self.batch_size = batch_size
+        self.max_length = max_length
         self.model = BGEM3FlagModel(model_name, use_fp16=use_fp16, device=device)
 
     def _norm(self, arr):
+        arr = arr.astype("float32", copy=False)
         faiss.normalize_L2(arr)
         return arr
 
     def embed_documents(self, texts):
-        out = self.model.encode(texts, max_length=8192)
+        out = self.model.encode(texts, batch_size=self.batch_size, max_length=self.max_length)
         vecs = out["dense_vecs"].astype("float32")
         return self._norm(vecs).tolist()
 
     def embed_query(self, text):
-        out = self.model.encode([text], max_length=8192)
+        out = self.model.encode([text], batch_size=1, max_length=self.max_length)
         vec = out["dense_vecs"].astype("float32")
         return self._norm(vec)[0].tolist()
+
+
+def load_embedding_model(embedding_type: str = "bge-m3") -> Embeddings:
+    """Instantiate a LangChain-compatible embedding model by short name or HF ID."""
+    key = (embedding_type or "bge-m3").strip().lower()
+    if key in {"bge-m3", "bgem3", "baai/bge-m3", "model"}:
+        return BGEM3EmbeddingsLC()
+    if key in {"snowflake", "arctic", "snowflake/snowflake-arctic-embed-l-v2.0"}:
+        return STEmbeddingsSnowflake()
+    if key in {"e5", "multilingual-e5", "intfloat/multilingual-e5-base"}:
+        return STEmbeddingsE5()
+    if key in {"labse", "sentence-transformers/labse"}:
+        return STEmbeddingsLaBSE()
+    raise ValueError(
+        f"Unknown embedding_type '{embedding_type}'. "
+        "Supported: 'bge-m3', 'snowflake', 'e5', 'labse'."
+    )
